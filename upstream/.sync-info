@@ -1,5 +1,5 @@
-commit=e310cf34d27bcf0a45d241da199ea4e2b4032d02
-timestamp=2026-12-06T09:43:43Z
+commit=056368ae22309006b55e283a5597399b5af9e9b8
+timestamp=2026-12-21T08:14:14Z
 upstream_url=https://github.com/jkjoy/Simple-PHP-Blog
 upstream_branch=main
-source_ref=v1.14.38
+source_ref=v1.14.39
